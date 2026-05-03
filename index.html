@@ -86,16 +86,17 @@
       z-index: 1;
     }
     .hero {
-      padding: 40px 36px;
+      padding: 48px 40px;
       text-align: center;
       position: relative;
+      background: transparent;
+      border-radius: 0;
+      box-shadow: none;
+      backdrop-filter: none;
+      margin: 16px 20px 0;
     }
     .hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at top left, rgba(255,255,255,0.9), transparent 45%), radial-gradient(circle at bottom right, rgba(255,183,197,0.45), transparent 30%);
-      pointer-events: none;
+      content: none;
     }
     .hero * {
       position: relative;
@@ -106,21 +107,21 @@
       margin-bottom: 12px;
       letter-spacing: -0.04em;
       color: #7ab8f5;
-      background: rgba(255, 255, 255, 0.72);
       display: inline-block;
       padding: 0.35em 0.6em;
       border-radius: 18px;
       backdrop-filter: blur(4px);
+      background: transparent;
     }
     p.subtitle {
       font-size: 1.15rem;
       margin-bottom: 24px;
       color: #7ab8f5;
-      background: rgba(255, 255, 255, 0.72);
       display: inline-block;
       padding: 0.3em 0.55em;
       border-radius: 16px;
       backdrop-filter: blur(4px);
+      background: transparent;
     }
     .card {
       display: grid;
@@ -129,10 +130,11 @@
       padding: 0 36px 40px;
     }
     .message {
-      background: #fff;
+      background: rgba(255, 255, 255, 0.45);
       border-radius: 24px;
       padding: 28px;
       box-shadow: inset 0 0 0 1px rgba(115, 60, 145, 0.08);
+      backdrop-filter: blur(6px);
     }
     .message h2 {
       margin-bottom: 14px;
@@ -154,7 +156,7 @@
       margin: 22px 0;
       padding: 18px 22px;
       border-left: 5px solid #ff6f91;
-      background: #fff1f8;
+      background: rgba(255, 241, 248, 0.72);
       border-radius: 18px;
       color: #62386e;
       font-style: italic;
@@ -276,38 +278,6 @@
         <p><strong>With lots and lots of love,<br>Your Anamcara, forever 🌸</strong></p>
       </article>
 
-      <section class="gallery">
-        <h2 class="gallery-title">Our Favorite Moments</h2>
-        <article class="photo">
-          <img src="pics/pic%201.jpeg" alt="Memory photo 1">
-          <span>Memory 1</span>
-        </article>
-        <article class="photo">
-          <img src="pics/pic%202.jpeg" alt="Memory photo 2">
-          <span>Memory 2</span>
-        </article>
-        <article class="photo">
-          <img src="pics/pic%203.jpeg" alt="Memory photo 3">
-          <span>Memory 3</span>
-        </article>
-        <article class="photo">
-          <img src="pics/pic%204.jpeg" alt="Memory photo 4">
-          <span>Memory 4</span>
-        </article>
-        <article class="photo">
-          <img src="pics/pic%205.jpeg" alt="Memory photo 5">
-          <span>Memory 5</span>
-        </article>
-        <article class="photo">
-          <img src="pics/pic%206.jpeg" alt="Memory photo 6">
-          <span>Memory 6</span>
-        </article>
-        <article class="photo">
-          <img src="pics/pic%207.jpeg" alt="Memory photo 7">
-          <span>Memory 7</span>
-        </article>
-      </section>
-
       <div class="cta">
         <button onclick="showSurprise()">Open Your Surprise</button>
         <button onclick="openMemoriesPage()">See Our Memories</button>
@@ -321,7 +291,7 @@
 
   <script>
     function showSurprise() {
-      alert('Happyyy Happierr andd Happiesttt Birthdayy Nannaa wishing you lots of love, success, and happiness. Did you receive any gift in a brown paper bag?');
+      alert('Happyyy Happierr andd Happiesttt Birthdayy Nannaa wishing you lots of love, success, and happiness. Did you receive any gift in a brown paper bag? ohh okay okay jst a sec call me i will tell you where it is hidden    😁');
     }
     function openMemoriesPage() {
       window.location.href = 'memories.html';
